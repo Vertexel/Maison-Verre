@@ -1,0 +1,6 @@
+{
+  "name": "Maison Verre",
+  "description": "3D fine-dining cooking game set in a 56-metre architectural restaurant kitchen with 200 recipes, custom ShaderLab lighting, TEV stages, CACAO ambient occlusion, Minnaert shading, subsurface scattering characters, animated cloth, and Tone.js kitchen audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
